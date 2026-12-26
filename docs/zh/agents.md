@@ -260,7 +260,7 @@ result = await Runner.run(agent, "Explain quines", hooks=LoggingHooks())
 print(result.final_output)
 ```
 
-有关完整的回调接口，请参阅[生命周期API参考](ref/lifecycle.md)。
+有关完整的回调接口，请参阅[生命周期API参考](../ref/lifecycle.md)。
 
 ### 函数执行次数统计 {#count-function-executions}
 
