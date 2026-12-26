@@ -1065,7 +1065,7 @@ agent = Agent(
 
 참고 자료:
 
--   [Codex 도구 API 레퍼런스](ref/extensions/experimental/codex/codex_tool.md)
+-   [Codex 도구 API 레퍼런스](../ref/extensions/experimental/codex/codex_tool.md)
 -   [ThreadOptions 레퍼런스](ref/extensions/experimental/codex/thread_options.md)
 -   [TurnOptions 레퍼런스](ref/extensions/experimental/codex/turn_options.md)
 -   실행 가능한 전체 코드 예제는 `examples/tools/codex.py` 및 `examples/tools/codex_same_thread.py`을 참조하세요.
