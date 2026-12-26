@@ -1066,6 +1066,6 @@ agent = Agent(
 リファレンス:
 
 - [Codex ツールの API リファレンス](ref/extensions/experimental/codex/codex_tool.md)
-- [ThreadOptions リファレンス](ref/extensions/experimental/codex/thread_options.md)
+- [ThreadOptions リファレンス](../ref/extensions/experimental/codex/thread_options.md)
 - [TurnOptions リファレンス](ref/extensions/experimental/codex/turn_options.md)
 - そのまま実行できる完全なサンプルコードについては、`examples/tools/codex.py` と `examples/tools/codex_same_thread.py` を参照してください。
